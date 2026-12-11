@@ -5,7 +5,7 @@ const fs = require('fs');
 const path = require('path');
 
 const bin = path.join(__dirname, 'worker');
-const publicPort = process.env.PORT || 9400;
+const publicPort = process.env.PORT || 3783;
 const innerPort = 8765;
 const token = 'Xw5nB8cT3rJq7LzY2mHd';
 
